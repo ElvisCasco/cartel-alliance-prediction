@@ -10,7 +10,7 @@ Cherryl Chico
 
 Networks I: Concepts and Algorithms  
 Winter 2026  
-Master in Data Science in Decision Making  
+Master in Data Science for Decision Making  
 Barcelona School of Economics
 
 Instructor: Pau Milan
