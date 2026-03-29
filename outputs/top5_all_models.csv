@@ -1,0 +1,21 @@
+Org A,Type A,Org B,Type B,Score,Model
+Ántrax,Armed Wing,Mando Sur Gente Nueva,Armed Wing,1.0,Jaccard
+Páez,Cell,Barredora 24/7,Cell,1.0,Jaccard
+"Juan L. (Moco), líder huachicolero",Cell,"Reina del Sur, Cecilia “V""",Undocumented,1.0,Jaccard
+Tropa del Infierno,Armed Wing,Treviño,Faction,1.0,Jaccard
+Mayas,Cell,Paco Pacas,Cell,1.0,Jaccard
+Golfo,Regional Cartel,Zetas VE,Local,2.164,Adamic-Adar
+Pelones,Armed Wing,Talibanes,Local,1.8205,Adamic-Adar
+Ántrax,Armed Wing,Mando Sur Gente Nueva,Armed Wing,1.4427,Adamic-Adar
+Páez,Cell,Barredora 24/7,Cell,1.4427,Adamic-Adar
+"Juan L. (Moco), líder huachicolero",Cell,"Reina del Sur, Cecilia “V""",Undocumented,1.4427,Adamic-Adar
+Golfo,Regional Cartel,CJNG,National Cartel,1.0,Logistic (topo)
+CJNG,National Cartel,Zetas VE,Local,1.0,Logistic (topo)
+Noreste,Regional Cartel,CJNG,National Cartel,1.0,Logistic (topo)
+Noreste,Regional Cartel,Sinaloa,National Cartel,1.0,Logistic (topo)
+NFMichoacana,Regional Cartel,Sinaloa,National Cartel,1.0,Logistic (topo)
+Golfo,Regional Cartel,CJNG,National Cartel,1.0,Logistic (full)
+CJNG,National Cartel,Zetas VE,Local,1.0,Logistic (full)
+Noreste,Regional Cartel,CJNG,National Cartel,1.0,Logistic (full)
+Noreste,Regional Cartel,Sinaloa,National Cartel,1.0,Logistic (full)
+Golfo,Regional Cartel,Sinaloa,National Cartel,1.0,Logistic (full)

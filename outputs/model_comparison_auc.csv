@@ -1,0 +1,5 @@
+Model,Mean_AUC,Std_AUC
+Jaccard,0.5204,0.0332
+Adamic_Adar,0.5241,0.0311
+Logistic_Topo,0.3494,0.0467
+Logistic_Full,0.6349,0.0384
